@@ -66,6 +66,7 @@ const prompt = ai.definePrompt({
   prompt: `Based on the deposit amount of {{depositAmount}} and tenure of {{tenureMonths}} months, suggest the best FD interest rate.
 
   Use the getMarketRate tool to get the current market rate. Explain the reasoning behind your suggestion.
+  If you cannot determine a rate, provide a default rate of 6.0 and explain that market data is unavailable for the given inputs.
   `,
 });
 
