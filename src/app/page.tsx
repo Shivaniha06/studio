@@ -17,7 +17,7 @@ export default function Home() {
         </div>
       </main>
       <footer className="text-center p-4 text-sm text-muted-foreground">
-        <p>&copy; {new Date().getFullYear()} Axis FD Navigator. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Shiva FD Navigator. All rights reserved.</p>
       </footer>
     </div>
   );

@@ -6,7 +6,7 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center gap-4 px-4 md:px-6">
         <Banknote className="h-8 w-8" />
         <h1 className="text-xl md:text-2xl font-headline tracking-tight">
-          Axis FD Navigator
+          Shiva FD Navigator
         </h1>
       </div>
     </header>
